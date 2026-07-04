@@ -19,7 +19,7 @@ A modern, responsive, and animated developer portfolio built using **React.js**,
 
 ## 🌐 Live Demo
 
-🔗 **Portfolio:** https://your-portfolio-link.vercel.app
+🔗 **Portfolio:**https://pranav-reddy.vercel.app/
 
 ---
 
